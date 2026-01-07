@@ -1,5 +1,4 @@
 import React from 'react';
-import SearchBox from './SearchBox';
 import ResultList from '../components/ResultList';
 import ProductInfo from '../components/ProductInfo';
 
